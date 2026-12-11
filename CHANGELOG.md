@@ -1,6 +1,11 @@
 # Change Log
 All notable changes to this project will be documented in this file.
 
+## 26Q4.0 staging 2026-12-11
+### Added
+- delete_role_user_asking changed to accomodate SK revokeUserRole renaming to revokeRole
+- Updated flaskbase to 26.4.0
+
 ## 1.4.0 2023-07-14
 ### Added
 - nothing added
