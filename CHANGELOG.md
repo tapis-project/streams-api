@@ -1,5 +1,10 @@
 # Change Log
 All notable changes to this project will be documented in this file.
+## 26Q4.0 2026-12-11
+### Added
+- Flaskbase updated to 26.4.0
+- SK.py updated to account for the change revokeUserRole was renamed to revokeRole
+
 ## 26Q3.0 2026-10-20
 ### Added
 - nothing added
