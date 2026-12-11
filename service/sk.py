@@ -291,7 +291,7 @@ def grant_role_user_asking(resource_id,role_name, resource_type, username):
 def delete_role_user_asking(resource_id,role_name, resource_type, username):
     rolename_with_oid = construct_role_name(resource_id, role_name, resource_type)
     logger.debug(rolename_with_oid)
-    delete_role_sk = t.sk.revokeUserRole(_tapis_set_x_headers_from_service=True,roleName=rolename_with_oid, tenant=g.tenant_id, user=username)
+    delete_role_sk = t.sk.revokeRole(_tapis_set_x_headers_from_service=True,roleName=rolename_with_oid, tenant=g.tenant_id, user=username)
     logger.debug(delete_role_sk)
 
     if ('1' in str(delete_role_sk)):
