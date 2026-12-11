@@ -1,5 +1,5 @@
 # inherit from the flaskbase
-FROM tapis/flaskbase
+FROM tapis/flaskbase::26.4.0
 
 # set the name of the api, for use by
 ENV TAPIS_API streams
